@@ -1,11 +1,11 @@
 {
-    "version":  "0.3.11",
+    "version":  "0.3.12",
     "notes":  "- Excel export of every report: the same title and the same columns as your company\u0027s web page (hidden columns too), with the title in the first row\n- Visit Report: the same columns and rows as the web page, the Sales Rep filter, invoice numbers, and Close Visit in the visit window\n- Sales invoice: the same page as the web for companies on the new web view (fields, quantities, free items, totals), To Approve and refresh customer\n- Purchase documents: the same page and buttons as the web; purchase invoice Export and Recalc\n- Sales Order: Print with price prints the web\u0027s order page\n- Route planning: add customers to a saved plan with the Edit right; renamed pages and new reports open without a new app version",
-    "pub_date":  "2026-12-19T11:23:09Z",
+    "pub_date":  "2026-12-23T08:05:12Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNDFVNFllSFlTRkVHYVlxZDIrMnh4UzRQdmdVRzJNL1pxMmh0ajNHRUc2ZERYd0JxVDRCZVZYSlM5RzFJSGI5ZU9sSzVlVFBQMmNad1loUmUrcHE1TEJSVWVuUWxqdEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njc5Mzg2CWZpbGU6Um9ja2V5IERlc2t0b3BfMC4zLjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuMTEKVU1BYTlncjlDY3dyclN4Z0gwZ3JGbC9qNTNBZGpSQXVmWkN6a095NkNxM1AxMHkwWlBBRFFoZEM0U2dhempHZjk3QXF3MHZvWnZabEczZFNkbG9xRHc9PQo=",
-                                             "url":  "https://raw.githubusercontent.com/abtpltd/RockeyDesktop-updates/master/releases/0.3.11/Rockey-Desktop-0.3.11-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNDFVNFllSFlTRkNiVVdDZERVTUdKWUdIZEJKeW5FTElrbFh1bklnK1RnYTZRcHpwM3U5ZjR6T1d0R3pjSTVQYmlRUDM2OVA4VitXN0lRU1dWaDdQVTFTNDFORVkrTHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDEzMTExCWZpbGU6Um9ja2V5IERlc2t0b3BfMC4zLjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuMTIKS3JLSW01cGpiMDNKd3ZyVWlhcGR3TkJRU25NUit5U0s3NFl3TXh2aFppWUQ3cm1mVFJPdzdSTmszZE5laUhGZklKN1FVcXZPV1FOa2M3ZGxxelNqRHc9PQo=",
+                                             "url":  "https://raw.githubusercontent.com/abtpltd/RockeyDesktop-updates/master/releases/0.3.12/Rockey-Desktop-0.3.12-setup.exe"
                                          }
                   }
 }
